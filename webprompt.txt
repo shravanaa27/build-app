@@ -1,0 +1,17 @@
+
+
+Create a Next.js web application with authentication and OTP verification.
+
+Requirements:
+
+* Pages: Signup, Login, Verify OTP, Dashboard (protected)
+* During signup/login, allow email or mobile input
+* After input, call backend to send OTP
+* Create OTP verification page (enter 6-digit code)
+* Handle resend OTP and countdown timer
+* Store auth token securely after verification
+* Implement protected routes
+* Show loading, validation, and error states
+* Use environment variables for API base URL
+
+Generate folder structure and starter code.

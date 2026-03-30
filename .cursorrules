@@ -1,0 +1,82 @@
+
+# General Rules
+
+* Write clean, readable, and modular code
+* Keep functions small and focused
+* Use consistent naming conventions
+* Avoid unnecessary complexity
+* Use environment variables for configs
+
+# Architecture Rules
+
+* Follow layered architecture: routes → controllers → services → models
+* Keep modules loosely coupled
+* Prepare codebase for future microservices
+
+# Backend Rules (Node.js + Express)
+
+* Use async/await (no callbacks)
+* Controllers: handle request/response only
+* Services: contain business logic
+* Models: handle database queries only
+* Routes: define endpoints and attach middleware
+* Middleware: handle auth, validation, errors
+
+# Authentication Rules
+
+* Use PASETO (not JWT)
+* Validate token in middleware
+* Return 401 for unauthorized access
+* Never expose sensitive data in API responses
+
+# OTP Rules
+
+* Generate 6-digit OTP
+* Store OTP with expiry (5 minutes)
+* Limit attempts (max 5)
+* Implement resend OTP with cooldown
+* Securely store or hash OTP
+
+# Database Rules (PostgreSQL)
+
+* Use UUID as primary keys
+* Maintain proper foreign key relationships
+* Use created_at and updated_at timestamps
+* Normalize data (avoid duplication)
+* Add indexes for frequently queried fields
+
+# API Rules
+
+* Follow REST standards
+* Use proper HTTP methods (GET, POST, PUT, DELETE)
+* Use consistent response format
+* Handle errors with proper status codes
+
+# Web Rules (Next.js)
+
+* Use component-based architecture
+* Keep components reusable and small
+* Separate UI and API logic (services folder)
+* Protect routes based on authentication
+* Handle loading and error states
+
+# Mobile Rules (Flutter)
+
+* Follow clean architecture (screens, widgets, services, models)
+* Keep UI and business logic separate
+* Use reusable widgets
+* Store tokens securely
+* Handle API errors and loading states
+
+# Security Rules
+
+* Hash passwords using bcrypt
+* Validate all inputs
+* Use HTTPS
+* Implement rate limiting for auth APIs
+
+# Scaling Rules
+
+* Design services to be independent
+* Avoid tight coupling between modules
+* Structure code for easy microservice migration

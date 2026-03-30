@@ -1,0 +1,53 @@
+Extend the existing full-stack app (Next.js web, Flutter mobile, Node.js backend) with e-commerce core features.
+
+Modules to build:
+
+1. Products:
+
+* List products (with pagination)
+* Top deals, new arrivals
+* Product details page
+* Add to cart
+* Buy now
+
+2. Categories:
+
+* Categories list (e.g., chairs, tables, sofa, TV stands)
+* Filter products by category
+
+3. Cart:
+
+* Add/remove/update items
+* View cart summary
+* Checkout flow (basic, no payment integration yet)
+
+4. Profile:
+
+* View and edit profile
+* My orders
+* Delivery details
+* Change password
+* Settings
+* Help center
+* Logout
+
+Backend:
+
+* Create separate modules: products, categories, cart, orders, user
+* Design REST APIs for each module
+* Use PostgreSQL (relations: users, products, categories, cart, orders)
+* Secure APIs with PASETO authentication
+
+Frontend (Web + Mobile):
+
+* Create pages/screens for each module
+* Connect APIs
+* Handle loading, errors, empty states
+
+Other:
+
+* Maintain clean modular architecture
+* Prepare structure for future microservices
+* Keep code reusable across web and mobile
+
+Generate folder structure, database schema, and starter APIs.

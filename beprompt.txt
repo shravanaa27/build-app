@@ -1,0 +1,43 @@
+
+Build a backend authentication system using Node.js and Express with custom OTP.
+
+Requirements:
+
+* Modular structure (controllers, routes, services, models, middleware)
+* Use PostgreSQL database
+
+User Model:
+
+* id, email (optional), phone (optional), password_hash (optional), is_verified, created_at
+
+OTP Model:
+
+* id, user_id, otp_code, expires_at, attempts_count
+
+Authentication Flow:
+
+* Signup/Login: accept email or phone
+* Generate 6-digit OTP
+* Store OTP in DB with expiry (5 minutes)
+* Send OTP via SMS/email provider
+* Verify OTP API (match + not expired)
+* Mark user as verified after success
+
+Token:
+
+* Use PASETO for authentication after OTP verification
+
+Security:
+
+* Hash OTP or store securely
+* Limit attempts (e.g., max 5 tries)
+* Rate limit OTP requests
+* Input validation and error handling
+
+Other:
+
+* REST APIs for web and mobile
+* Use environment variables
+* Design for future Redis integration (optional)
+
+Generate folder structure and starter code.
